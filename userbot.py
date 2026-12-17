@@ -21,7 +21,7 @@ import yt_dlp
 # ==========================================
 API_ID = int(os.environ.get("API_ID", 33592956))
 API_HASH = os.environ.get("API_HASH", "7f9cf6f33fc08f998cfe29ac83e460ad")
-STRING_SESSION = os.environ.get("STRING_SESSION", "1BVtsOLIBu18nzPfRvZ3wIaA29_SpJSZzg1-sobkxUQI9z47qZMfCySKVBKy9pOMDv1gBD8YsnLf2EXoDq-_jQ1xk0uQmKd7e9olbTNA86wE5sGAp138R7J80zWApnbwF7S30eoylBrg-Gf7LgWqfEEX0aVk5LGt-gmy5hu9mZkvui5LzRLmaNP4-f6eu-HWslKVCAOTYyXYaz_3FS5QCmXLWZFtOucZics643JKCF74iOgZtQzRCsXP6rfXgAHtVGx4V8qB0yVRTDe74OBBIjSnnhFdP7mVPUYIGQsIIt3PpDwduMW4i2zEeSTKfO7R3VwRnzajp265o7IZVwNiU3h-ZMgAI7JU=")
+STRING_SESSION = os.environ.get("STRING_SESSION", "1BVtsOLkBu6RtQ9rmo5WOV1G3OJ-zMSordnED1X2aXQqheX_W7UiaJ5syH9iHg7t3yVOmvkf_sZo_Wpb0hN4p_gU-5_K4XRbSblRHtxZ0g6KVbsiCfcay9bbyNJhhkkPfD1JOpBqEG94mOFDe7o957OpgvGuLMcRPo0uYGcQ5AkqJA4B_ijBipJV2V8h9Cxt1WLIkeY6cBH7epbDZvcpR-q2z21BIuBMQqbLZTX8JmnAfKYmQhUUU_V3IjOtD8UyIafZJcUl_v4Msr5-scmYelJ97pjwHgfLrAM3X7F114vhNxHJhM1jENNNnKNsPtKg7kja4uZvKsgzsNsMUNSVf6OneO_O_Xps=")
 
 if not API_ID or not API_HASH or not STRING_SESSION:
     raise SystemExit("❌ Missing API_ID, API_HASH, or STRING_SESSION in Railway Variables!")
